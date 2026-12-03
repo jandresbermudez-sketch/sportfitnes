@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Club de levantamiento de pesas Sport Fitness en Palmira. Entrena halterofilia, powerlifting y fuerza en un ambiente unisex, seguro y profesional.">
+  <meta name="keywords" content="gimnasio pesas Palmira, halterofilia Palmira, powerlifting Palmira, levantamiento de pesas, club Sport Fitness Palmira">
+  <meta name="theme-color" content="#121212">
+  <title>Sport Fitness | Club de Fuerza y Levantamiento de Pesas en Palmira</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Sport Fitness, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">SF</span>
+        <span>SPORT <strong>FITNESS</strong></span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Abrir menú de navegación">
+      <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#disciplinas">Disciplinas</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+        <a class="button button-small button-primary" href="#reserva">Clase Gratis</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">LEVANTAMIENTO DE PESAS · PALMIRA</p>
+        <h1 id="hero-title">Forja tu mejor versión en <span>Palmira</span></h1>
+        <p class="hero-copy">Más que un gimnasio: el templo de la fuerza unisex, la halterofilia y el powerlifting en el Valle del Cauca.</p>
+        <div class="hero-actions" aria-label="Acciones principales">
+          <a class="button button-primary" href="#reserva">Empieza hoy</a>
+          <a class="button button-secondary" href="#planes">Ver planes</a>
+        </div>
+        <ul class="hero-stats" aria-label="Beneficios principales">
+          <li><strong>100%</strong><span>Unisex</span></li>
+          <li><strong>+10</strong><span>Años de experiencia</span></li>
+          <li><strong>2</strong><span>Especialidades</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="value-section section" aria-labelledby="value-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">NUESTRA DIFERENCIA</p>
+          <h2 id="value-title">¿Por qué Sport Fitness?</h2>
+        </header>
+        <div class="value-grid">
+          <article class="value-card">
+            <span class="value-number" aria-hidden="true">01</span>
+            <h3>Equipamiento olímpico certificado</h3>
+            <p>Plataformas, barras, discos y máquinas seleccionadas para elevar tu técnica y tu rendimiento con seguridad.</p>
+          </article>
+          <article class="value-card">
+            <span class="value-number" aria-hidden="true">02</span>
+            <h3>Entrenamiento personalizado unisex</h3>
+            <p>Programación técnica adaptada a tu nivel. Aquí no hay etiquetas: hay objetivos, disciplina y resultados.</p>
+          </article>
+          <article class="value-card">
+            <span class="value-number" aria-hidden="true">03</span>
+            <h3>Comunidad sin prejuicios</h3>
+            <p>Un ambiente competitivo y cercano donde hombres y mujeres progresan juntos con respeto y sentido de pertenencia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="disciplines section" id="disciplinas" aria-labelledby="disciplines-title">
+      <div class="container">
+        <header class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">ENTRENAMIENTO ESPECIALIZADO</p>
+            <h2 id="disciplines-title">Elige tu disciplina</h2>
+          </div>
+          <p>Cada programa combina técnica, fuerza y seguimiento profesional para que avances con propósito.</p>
+        </header>
+
+        <div class="discipline-grid">
+          <article class="discipline-card">
+            <img src="./assets/img/halterofilia-entrenamiento.jpeg" alt="Atleta de Sport Fitness entrenando levantamiento de pesas en Palmira">
+            <div class="discipline-content">
+              <span>01 / TÉCNICA</span>
+              <h3>Levantamiento Olímpico</h3>
+              <p>Arranque y envión con corrección de técnica, movilidad y progresión controlada.</p>
+              <a href="#reserva" aria-label="Consultar programa de levantamiento olímpico">Explorar programa <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="discipline-card">
+            <img src="./assets/img/atleta-competencia.jpeg" alt="Atleta de Sport Fitness celebrando un levantamiento en competencia">
+            <div class="discipline-content">
+              <span>02 / POTENCIA</span>
+              <h3>Powerlifting y Fuerza Base</h3>
+              <p>Sentadilla, banca y peso muerto con programas de fuerza diseñados para tu nivel.</p>
+              <a href="#reserva" aria-label="Consultar programa de powerlifting">Explorar programa <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="discipline-card">
+            <img src="./assets/img/atleta-fuerza.jpeg" alt="Atleta de Sport Fitness preparándose para levantar una barra">
+            <div class="discipline-content">
+              <span>03 / RENDIMIENTO</span>
+              <h3>Acondicionamiento e Hipertrofia</h3>
+              <p>Entrenamiento unisex para ganar músculo, mejorar composición corporal y rendir mejor.</p>
+              <a href="#reserva" aria-label="Consultar programa de acondicionamiento físico">Explorar programa <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section section" aria-labelledby="video-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">MOMENTOS REALES DEL CLUB</p>
+          <h2 id="video-title">Sport Fitness en acción</h2>
+          <p class="section-intro">Mira de cerca la energía, la técnica y la pasión por el levantamiento de pesas.</p>
+        </header>
+        <div class="video-grid">
+          <figure class="video-card">
+            <video controls preload="metadata" playsinline poster="./assets/img/halterofilia-entrenamiento.jpeg" aria-label="Video de entrenamiento de levantamiento de pesas, Sport Fitness">
+              <source src="./assets/video/entrenamiento-01.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+              <a href="./assets/video/entrenamiento-01.mp4">Abrir el video</a>
+            </video>
+            <figcaption>Técnica que se construye</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="metadata" playsinline poster="./assets/img/hero-halterofilia.jpeg" aria-label="Video de halterofilia, Sport Fitness Palmira">
+              <source src="./assets/video/entrenamiento-02.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+              <a href="./assets/video/entrenamiento-02.mp4">Abrir el video</a>
+            </video>
+            <figcaption>Fuerza en movimiento</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video class="video-landscape" controls preload="metadata" playsinline poster="./assets/img/atleta-competencia.jpeg" aria-label="Video de atleta en competencia de levantamiento de pesas">
+              <source src="./assets/video/entrenamiento-03.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+              <a href="./assets/video/entrenamiento-03.mp4">Abrir el video</a>
+            </video>
+            <figcaption>Cada intento cuenta</figcaption>
+          </figure>
+          <figure class="video-card">
+            <video controls preload="metadata" playsinline poster="./assets/img/atleta-fuerza.jpeg" aria-label="Video de entrenamiento de fuerza en Sport Fitness">
+              <source src="./assets/video/entrenamiento-04.mp4" type="video/mp4">
+              Tu navegador no puede reproducir este video.
+              <a href="./assets/video/entrenamiento-04.mp4">Abrir el video</a>
+            </video>
+            <figcaption>Entrenamos en comunidad</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans section" id="planes" aria-labelledby="plans-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">MEMBRESÍAS</p>
+          <h2 id="plans-title">Invierte en tu fuerza</h2>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="plan-card">
+            <header>
+              <p>Plan</p>
+              <h3>Básico</h3>
+            </header>
+            <p class="price"><span>$</span>120.000 <small>/ mes</small></p>
+            <ul>
+              <li>Acceso al área de pesas</li>
+              <li>Inducción de técnica inicial</li>
+              <li>Horario convencional</li>
+              <li>Evaluación mensual</li>
+            </ul>
+            <a class="button button-secondary" href="https://wa.me/573234450547?text=Hola%20Sport%20Fitness,%20quiero%20información%20sobre%20el%20Plan%20Básico" target="_blank" rel="noopener" aria-label="Consultar Plan Básico por WhatsApp">Elegir básico</a>
+          </article>
+
+          <article class="plan-card plan-featured" aria-label="Plan más popular">
+            <span class="popular-badge">Más popular</span>
+            <header>
+              <p>Plan</p>
+              <h3>Fuerza Total</h3>
+            </header>
+            <p class="price"><span>$</span>180.000 <small>/ mes</small></p>
+            <ul>
+              <li>Acceso ilimitado al club</li>
+              <li>Plan de entrenamiento mensual</li>
+              <li>Corrección técnica personalizada</li>
+              <li>Seguimiento de progreso</li>
+              <li>Acceso a clases de disciplina</li>
+            </ul>
+            <a class="button button-primary" href="https://wa.me/573234450547?text=Hola%20Sport%20Fitness,%20quiero%20información%20sobre%20el%20Plan%20Fuerza%20Total" target="_blank" rel="noopener" aria-label="Consultar Plan Fuerza Total por WhatsApp">Únete al club</a>
+          </article>
+
+          <article class="plan-card">
+            <header>
+              <p>Plan</p>
+              <h3>Atleta VIP</h3>
+            </header>
+            <p class="price"><span>$</span>280.000 <small>/ mes</small></p>
+            <ul>
+              <li>Todo lo incluido en Fuerza Total</li>
+              <li>Sesiones 1 a 1 prioritarias</li>
+              <li>Periodización competitiva</li>
+              <li>Control mensual de variables</li>
+              <li>Preparación para torneos</li>
+            </ul>
+            <a class="button button-secondary" href="https://wa.me/573234450547?text=Hola%20Sport%20Fitness,%20quiero%20información%20sobre%20el%20Plan%20Atleta%20VIP" target="_blank" rel="noopener" aria-label="Consultar Plan Atleta VIP por WhatsApp">Ser atleta VIP</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">COMUNIDAD SPORT FITNESS</p>
+          <h2 id="testimonials-title">Atletas que inspiran en Palmira</h2>
+        </header>
+        <div class="testimonial-grid">
+          <article class="testimonial-card athlete-card">
+            <img src="./assets/img/atleta-medallista.jpeg" alt="Deportista de levantamiento de pesas con medalla, parte de la comunidad local">
+            <div class="athlete-caption">
+              <p class="eyebrow">DISCIPLINA Y CONSTANCIA</p>
+              <h3>La fuerza se construye cada día</h3>
+              <p>Un espacio para que cada atleta desarrolle su potencial y celebre sus logros.</p>
+            </div>
+          </article>
+          <article class="testimonial-card athlete-card">
+            <img src="./assets/img/atleta-fuerza.jpeg" alt="Atleta de levantamiento de pesas celebrando su esfuerzo en competencia">
+            <div class="athlete-caption">
+              <p class="eyebrow">FUERZA SIN GÉNERO</p>
+              <h3>Progreso, técnica y comunidad</h3>
+              <p>Entrenamos juntos en un ambiente inclusivo, con metas propias y apoyo mutuo.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="reserva" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" id="ubicacion">
+          <p class="eyebrow">TU PRIMER ENTRENAMIENTO ES GRATIS</p>
+          <h2 id="contact-title">Agenda tu clase de prueba</h2>
+          <p>Conoce el club, prueba los equipos y recibe una orientación inicial sin compromiso.</p>
+
+          <div class="schedule" id="horarios">
+            <h3>Horarios de atención</h3>
+            <dl>
+              <div><dt>Lunes a Viernes</dt><dd>5:30 a. m. – 9:30 p. m.</dd></div>
+              <div><dt>Sábado</dt><dd>7:00 a. m. – 5:00 p. m.</dd></div>
+              <div><dt>Domingo</dt><dd>8:00 a. m. – 12:00 p. m.</dd></div>
+            </dl>
+          </div>
+
+          <div class="location-card">
+            <div>
+              <span>Ubicación</span>
+              <strong>Palmira, Valle del Cauca</strong>
+              <p>Dirección exacta disponible al confirmar tu cita.</p>
+            </div>
+            <a class="whatsapp-link" href="https://wa.me/573234450547?text=Hola%20Sport%20Fitness,%20quiero%20agendar%20mi%20clase%20gratis" target="_blank" rel="noopener" aria-label="Contactar Sport Fitness por WhatsApp">
+              WhatsApp
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="lead-form" id="lead-form" action="https://wa.me/573234450547" method="get" aria-label="Formulario para reservar una clase de prueba">
+          <h3>Reserva tu espacio</h3>
+          <div class="form-grid">
+            <label>
+              Nombre completo
+              <input type="text" name="name" autocomplete="name" placeholder="Tu nombre" required>
+            </label>
+            <label>
+              Teléfono / WhatsApp
+              <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+57 300 000 0000" required>
+            </label>
+            <label>
+              Disciplina de interés
+              <select name="discipline" required>
+                <option value="" selected disabled>Selecciona una opción</option>
+                <option>Levantamiento Olímpico</option>
+                <option>Powerlifting y Fuerza Base</option>
+                <option>Acondicionamiento e Hipertrofia</option>
+              </select>
+            </label>
+            <label>
+              Horario preferido
+              <select name="schedule" required>
+                <option value="" selected disabled>Selecciona un horario</option>
+                <option>Mañana</option>
+                <option>Tarde</option>
+                <option>Noche</option>
+              </select>
+            </label>
+            <label class="full-field">
+              Cuéntanos tu objetivo
+              <textarea name="goal" rows="4" placeholder="¿Qué quieres lograr entrenando?"></textarea>
+            </label>
+          </div>
+          <button class="button button-primary form-button" type="submit">Agendar clase gratuita</button>
+          <p class="form-note">Tus datos son confidenciales. Te responderemos por WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Volver al inicio">
+          <span class="brand-mark" aria-hidden="true">SF</span>
+          <span>SPORT <strong>FITNESS</strong></span>
+        </a>
+        <p>Fuerza sin género. Palmira, Valle del Cauca.</p>
+      </div>
+      <nav aria-label="Enlaces rápidos">
+        <h2>Enlaces rápidos</h2>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#disciplinas">Disciplinas</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#reserva">Reserva tu clase</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Síguenos</h2>
+        <div class="social-links">
+          <a href="https://www.instagram.com/ligadepesasff.aa?gwpx=MW03eTEzaTkwOGdxcw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="Sport Fitness en Instagram">IG</a>
+          <a href="https://www.tiktok.com/@andresbermudez114?_r=1&amp;_t=ZS-9BvXArEb3vW" target="_blank" rel="noopener" aria-label="Sport Fitness en TikTok">TK</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Sport Fitness Palmira. Todos los derechos reservados.</p>
+      <p>Unisex · Fuerza · Comunidad</p>
+    </div>
+  </footer>
+  <script src="./js/contact-form.js" defer></script>
+</body>
+</html>
